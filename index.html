@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Mozart Milan</title>
-<meta name="claude:search" content="The one-page portfolio website of Mozart Milan, artist/violinist and owner of the record label Milano. Visitors see portraits, play the four open violin strings by pressing ice crystals, read a programme and find contact details. Liquid-chrome snowflake built from six violins, electric blue, amber and black, then pale ice gradients, dressed for the holidays with falling snow and snowdrifts. Also a musician site, personal site or booking page.">
+<meta name="claude:search" content="The one-page portfolio website of Mozart Milan, artist/violinist and owner of the record label Milano. Visitors see portraits, open a separate photos page, play the four open violin strings by pressing ice crystals, read a programme and find contact details. Liquid-chrome snowflake built from six violins, electric blue, amber and black, then pale ice gradients, dressed for the holidays with falling snow and snowdrifts. Also a musician site, personal site or booking page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
 <style>
@@ -20,6 +20,10 @@ a{color:inherit}
 .note{font-size:14px;opacity:.75}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
+<script>{const root=document.documentElement;let was=false;
+const show=()=>{const g=location.hash==='#photos';root.classList.toggle('gallery',g);
+  if(g)scrollTo({top:0,behavior:'instant'});else if(was)(document.getElementById(location.hash.slice(1))||document.body).scrollIntoView({behavior:'instant'});was=g};
+show();addEventListener('hashchange',show);addEventListener('DOMContentLoaded',show)}</script>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="logo" viewBox="0 0 100 100"><mask id="cut"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="50" r="5.4"/><path transform="translate(70.5 0) skewX(-14)" fill="none" stroke="#000" stroke-width="8" d="M-16.5 112V60.5M-16.5 76.5a8.25 8.7 0 0 1 16.5 0V112M0 76.5a8.25 8.7 0 0 1 16.5 0V112"/></mask><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#cut)"/></symbol>
@@ -39,9 +43,9 @@ a{color:inherit}
 
 <style>
 .hero{position:relative;min-height:min(100svh,980px);display:flex;flex-direction:column;overflow:clip;isolation:isolate;
-background:radial-gradient(ellipse 34% 40% at 69% 50%,#05070f 0 30%,#0b2a8c 62%,#1f5fff00 100%),radial-gradient(ellipse 52% 62% at 69% 54%,#4d82ff 0 34%,#1f5fff 52%,#0b2a8c88 76%,#05070f00 100%),var(--night)}
+background:radial-gradient(ellipse 34% 40% at 65% 50%,#05070f 0 30%,#0b2a8c 62%,#1f5fff00 100%),radial-gradient(ellipse 52% 62% at 65% 54%,#4d82ff 0 34%,#1f5fff 52%,#0b2a8c88 76%,#05070f00 100%),var(--night)}
 .grain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.16}
-#gem{position:absolute;z-index:-1;left:69%;top:49%;width:min(98svh,66vw,960px);aspect-ratio:1;transform:translate(-50%,-51%)}
+#gem{position:absolute;z-index:-1;left:65%;top:49%;width:min(98svh,66vw,960px);aspect-ratio:1;transform:translate(-50%,-51%)}
 nav{display:flex;align-items:center;gap:6px 26px;padding-block:18px}
 nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
@@ -58,7 +62,7 @@ nav svg{width:46px;height:46px}
 </style>
 <header class="hero" id="top"><div class="grain"></div>
 <canvas id="gem" role="img" aria-label="A snowflake in liquid blue and gold chrome, its six arms formed by six violins"></canvas>
-<nav class="in"><a href="#top" aria-label="Milano, home"><svg><use href="#logo"/></svg></a><a href="#about">About</a><a href="#programme">Music</a><a href="#contact">Contact</a></nav>
+<nav class="in"><a href="#top" aria-label="Milano, home"><svg><use href="#logo"/></svg></a><a href="#about">About</a><a href="#programme">Music</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav>
 <div class="say in"><h1>Mozart Milan</h1><p>Artist/Violinist, and owner of the record label Milano.</p></div>
 <div class="rule in" aria-hidden="true"><svg><use href="#logo"/><use href="#hat"/></svg></div>
 </header>
@@ -119,12 +123,42 @@ nav svg{width:46px;height:46px}
 <li><b>Invierno Porteño</b><span>Astor Piazzolla</span><span>1970</span></li>
 </ul></div></section>
 
-<section class="call" id="contact"><div class="grain"></div><div class="in"><figure><div class="drift" data-h="30" data-taper="1"></div><img src="bench.jpg" loading="lazy" alt="Mozart Milan in a white sweatshirt, smiling on a round wooden bench with a violin, bow and white case"></figure>
+<section class="call" id="contact"><div class="grain"></div><div class="in"><figure><div class="drift" data-h="30" data-taper="1"></div><img src="smile.jpg" loading="lazy" style="object-position:62% 50%;filter:grayscale(1) brightness(.86) contrast(1.16)" alt="Mozart Milan in a white shirt and grey tie, smiling and holding his violin and bow in a bright hall"></figure>
 <div><h2>Book a date</h2><p>Send the date, the place and roughly how long you’d like music for.</p>
 <a class="mail" href="mailto:mozartmilan@outlook.com">mozartmilan@outlook.com</a><span class="pile"><span class="drift" data-h="13" data-taper="1" data-in="14"></span><button class="btn" id="copy">Copy email address</button></span></div></div></section>
 </main>
-<style>footer{padding-block:30px}footer .rule{padding-bottom:16px}footer nav{justify-content:center;padding:0}footer nav a:first-child{margin:0;color:inherit}</style>
-<footer><div class="rule in" aria-hidden="true"><svg><use href="#logo"/><use href="#hat"/></svg></div><nav class="in" aria-label="Footer"><a href="#top">Back to top</a><a href="#about">About</a><a href="#programme">Music</a><a href="#contact">Contact</a></nav><p class="note" style="text-align:center;margin:10px auto 0">Mozart Milan, Milano</p></footer>
+<style>
+#photos{display:none;background:var(--night)}.gallery #photos{display:block}.gallery .hero,.gallery main{display:none}
+#photos h1{font-size:clamp(46px,8vw,120px);padding-block:clamp(28px,5vw,72px) 0}
+[aria-current]{text-decoration:underline;text-decoration-color:var(--amber);text-decoration-thickness:3px;text-underline-offset:8px}
+.gallery .up,.home{display:none}.gallery .home{display:inline}
+@media(max-width:400px){nav{column-gap:14px!important}}
+</style>
+<!-- Photos page: opens at #photos -->
+<div id="photos"><nav class="in" aria-label="Photos page"><a href="#top" aria-label="Milano, home"><svg><use href="#logo"/></svg></a><a href="#about">About</a><a href="#programme">Music</a><a href="#photos" aria-current="page">Photos</a><a href="#contact">Contact</a></nav>
+<h1 class="in">Photos</h1>
+<style>
+.shots{display:flex;gap:10px}.shots figure{margin:0;flex:var(--r) 1 0;aspect-ratio:var(--r)}
+.stage{padding-block:clamp(20px,3vw,40px) clamp(70px,8vw,120px);background:var(--night)}
+.stage h2,.off h2{margin-bottom:clamp(22px,3vw,44px)}
+@media(max-width:760px){.shots{flex-wrap:wrap}.shots figure{flex:1 1 40%}.shots .full{flex:1 1 100%;order:-1}.shots .last{order:1}.shots .sq{aspect-ratio:1}.sq img{object-position:50% 78%}}
+</style>
+<section class="stage"><div class="in"><h2>On stage</h2></div><div class="shots">
+<figure style="--r:.667"><img src="stage-1.jpg" alt="Mozart Milan playing the violin on a wet stage at night, eyes lowered, warm lights behind him"></figure>
+<figure class="full" style="--r:1.5"><img src="stage-2.jpg" alt="Mozart Milan playing the violin close up, in front of blue and yellow stage lights"></figure>
+<figure style="--r:.667"><img src="stage-3.jpg" alt="Mozart Milan playing the violin on stage at night, looking out past the bow"></figure>
+</div></section>
+<style>.off{position:relative;background:var(--blue);padding-block:clamp(84px,10vw,150px) clamp(44px,6vw,88px)}</style>
+<section class="off"><div class="drift" data-h="58"></div><div class="in"><h2>Off stage</h2><div class="shots">
+<figure style="--r:.75"><img src="van.jpg" loading="lazy" alt="Mozart Milan in sunglasses, hair down, looking out of a van window"></figure>
+<figure class="full sq" style="--r:.64"><img src="deck-smile.jpg" loading="lazy" alt="Mozart Milan in a black suit, sitting on a white deck by the water with his violin"></figure>
+<figure style="--r:.75"><img src="garden.jpg" loading="lazy" alt="Mozart Milan smiling among hanging lights, leaves and flamingo sculptures"></figure>
+<figure class="full last" style="--r:1.5"><img src="bench.jpg" loading="lazy" alt="Mozart Milan in a white sweatshirt, smiling on a round wooden bench with a violin, bow and white case"></figure>
+</div></div></section>
+
+</div>
+<style>footer{padding-block:30px}footer .rule{padding-bottom:16px}footer nav{justify-content:center;flex-wrap:wrap;padding-block:0}footer nav a:first-child{margin:0;color:inherit}</style>
+<footer><div class="rule in" aria-hidden="true"><svg><use href="#logo"/><use href="#hat"/></svg></div><nav class="in" aria-label="Footer"><a href="#top"><span class="up">Back to top</span><span class="home">Home</span></a><a href="#about">About</a><a href="#programme">Music</a><a href="#photos">Photos</a><a href="#contact">Contact</a></nav><p class="note" style="text-align:center;margin:10px auto 0">Mozart Milan, Milano</p></footer>
 
 <script>{
 const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
