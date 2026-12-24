@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mozart Milan</title>
+<meta name="claude:search" content="The one-page portfolio website of Mozart Milan, artist/violinist and owner of the record label Milano. Visitors see portraits, play the four open violin strings by pressing ice crystals, read a programme and find contact details. Liquid-chrome snowflake built from six violins, electric blue, amber and black, then pale ice gradients, dressed for the holidays with falling snow and snowdrifts. Also a musician site, personal site or booking page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+<style>
+:root{color-scheme:dark;--night:#05070f;--blue:#1f5fff;--ice:#a9bcff;--amber:#ffae00;--ink:#0b1240;--pale:#eef1ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--night);color:var(--pale);font:400 17px/1.6 "Mona Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-stretch:125%;font-weight:600;line-height:1.02;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,60px)}
+p{margin:0;max-width:56ch;text-wrap:pretty}
+img{display:block;width:100%;height:100%;object-fit:cover}
+canvas{display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+.in{width:min(1240px,100%);margin-inline:auto;padding-inline:max(20px,3vw)}
+.note{font-size:14px;opacity:.75}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="logo" viewBox="0 0 100 100"><mask id="cut"><rect width="100" height="100" fill="#fff"/><circle cx="50" cy="50" r="5.4"/><path transform="translate(70.5 0) skewX(-14)" fill="none" stroke="#000" stroke-width="8" d="M-16.5 112V60.5M-16.5 76.5a8.25 8.7 0 0 1 16.5 0V112M0 76.5a8.25 8.7 0 0 1 16.5 0V112"/></mask><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#cut)"/></symbol>
+<linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset=".25" stop-color="#fff"/><stop offset=".7" stop-color="#cfd3ff"/><stop offset="1" stop-color="#8e95f2"/></linearGradient>
+<symbol id="hat" viewBox="0 0 100 100" overflow="visible"><path fill="url(#snow)" d="M10 24C8 12 18 10 24 6C32-5 44-7 52-5C64-8 74 0 79 8C88 10 93 18 89 25C84 31 79 22 73 22C66 22 66 29 60 28C53 27 53 17 45 18C38 19 38 27 31 26C24 25 22 33 16 31C12 30 11 28 10 24Z"/></symbol></svg>
+
+<!-- Holiday snow: hides itself from 1 May 2027 (the date is in the small script below). To remove it, delete this style and canvas, every class="drift" element, the #hat uses and the last script -->
+<style>
+#flakes{position:fixed;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+.drift{position:absolute;left:0;top:0;width:100%;height:0;z-index:2;pointer-events:none}
+.drift svg{position:absolute;left:0;overflow:visible;display:block}
+.drift.end{top:100%}
+.frost,.prog,.call figure,.pile{position:relative}.prog{z-index:1}.pile{display:inline-block}
+.rule svg{overflow:visible}
+.spring #flakes,.spring .drift,.spring [href="#hat"]{display:none}.spring .hero .rule{padding-bottom:26px}.spring footer .rule{padding-bottom:16px}
+</style><script>if(new Date()>=new Date(2027,4,1))document.documentElement.classList.add('spring')</script><canvas id="flakes" aria-hidden="true"></canvas>
+
+<style>
+.hero{position:relative;min-height:min(100svh,980px);display:flex;flex-direction:column;overflow:clip;isolation:isolate;
+background:radial-gradient(ellipse 34% 40% at 69% 50%,#05070f 0 30%,#0b2a8c 62%,#1f5fff00 100%),radial-gradient(ellipse 52% 62% at 69% 54%,#4d82ff 0 34%,#1f5fff 52%,#0b2a8c88 76%,#05070f00 100%),var(--night)}
+.grain{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.16}
+#gem{position:absolute;z-index:-1;left:69%;top:49%;width:min(98svh,66vw,960px);aspect-ratio:1;transform:translate(-50%,-51%)}
+nav{display:flex;align-items:center;gap:6px 26px;padding-block:18px}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+nav a:first-child{margin-right:auto;color:var(--amber)}
+nav svg{width:46px;height:46px}
+.say{margin-top:auto;padding-bottom:26px}
+.say h1{font-size:clamp(46px,8vw,120px);max-width:5em}
+.say p{margin-top:20px;font-size:19px;max-width:32ch}
+.rule{display:flex;align-items:center;gap:22px;color:var(--amber);padding-bottom:62px}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--ice)}
+.rule svg{width:52px;height:52px}
+@media(max-width:760px){.hero{background:radial-gradient(ellipse 60% 26% at 50% 36%,#05070f 0 30%,#0b2a8c 62%,#1f5fff00 100%),radial-gradient(ellipse 100% 42% at 50% 38%,#4d82ff 0 34%,#1f5fff 52%,#0b2a8c88 76%,#05070f00 100%),var(--night)}
+#gem{left:50%;top:35%;width:min(118vw,60svh)}nav{gap:4px 18px}.say h1{font-size:clamp(44px,13.5vw,68px)}}
+</style>
+<header class="hero" id="top"><div class="grain"></div>
+<canvas id="gem" role="img" aria-label="A snowflake in liquid blue and gold chrome, its six arms formed by six violins"></canvas>
+<nav class="in"><a href="#top" aria-label="Milano, home"><svg><use href="#logo"/></svg></a><a href="#about">About</a><a href="#programme">Music</a><a href="#contact">Contact</a></nav>
+<div class="say in"><h1>Mozart Milan</h1><p>Artist/Violinist, and owner of the record label Milano.</p></div>
+<div class="rule in" aria-hidden="true"><svg><use href="#logo"/><use href="#hat"/></svg></div>
+</header>
+
+<style>
+.frost{background:linear-gradient(168deg,#5470ff 0,#8f9dff 24%,#c3c3ff 46%,#e3cdfb 66%,#f6eee9 100%);color:var(--ink)}
+.about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}
+.about figure{margin:0;aspect-ratio:1.05;max-height:920px;width:100%}
+.about img{object-position:40% 60%}
+.about div{padding:clamp(28px,5vw,80px) max(20px,4vw);display:grid;gap:22px}
+.about div p:nth-of-type(1){font-size:20px;line-height:1.5}
+.strings{padding-block:clamp(56px,8vw,120px)}
+.strings header{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 40px;align-items:end}
+#four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(24px,4vw,56px)}
+#four button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;justify-items:center;text-align:center;border-radius:12px;padding-bottom:14px}
+#four button:focus-visible{outline:3px solid var(--ink)}
+#four canvas{width:100%;aspect-ratio:1}
+#four b{font-size:clamp(34px,4.6vw,60px);font-stretch:125%;font-weight:600;line-height:1.1}
+#four i{display:block;width:70%;margin:10px 0;background:var(--ink)}
+#four .on i{animation:hum .09s linear infinite alternate}
+#four span{font-size:15px}
+@keyframes hum{from{transform:translateY(-2px)}to{transform:translateY(2px)}}
+@media(max-width:760px){.about,.strings header{grid-template-columns:minmax(0,1fr)}#four{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+</style>
+<main>
+<div class="frost"><div class="drift" data-h="64"></div>
+<section class="about" id="about"><figure><img src="deck.jpg" alt="Mozart Milan in a black suit, sitting on a weathered white deck beside the water with a violin and bow"></figure>
+<div><h2>A violin, a bow and whatever room we’re in</h2>
+<p><strong>Artist/Violinist</strong><br>I’m Mozart Milan, a soloist. I play recitals, concerts and recording sessions.</p>
+<p>Tell me about the occasion and the space, and I’ll suggest music that suits both.</p><p class="note">Played in Manila, Tromsø, Oslo and Innsbruck.</p></div></section>
+<section class="strings in"><header><h2>Press a crystal to hear its string</h2><p>A violin has four strings, tuned a fifth apart. The lower the string, the heavier the crystal. The sound here is synthesised in your browser.</p></header>
+<div id="four"></div></section>
+</div>
+
+<style>
+.prog{background:var(--amber);color:#0a0d1c;padding-block:clamp(56px,8vw,120px)}
+.prog ul{list-style:none;margin:clamp(24px,4vw,52px) 0 18px;padding:0;border-bottom:2px solid}
+.prog li{border-top:2px solid;padding:18px 0 20px;display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1.5fr) 7em;gap:4px 28px;align-items:baseline}
+.prog b{font-size:clamp(25px,3.5vw,46px);font-stretch:112%;font-weight:600;letter-spacing:-.025em;line-height:1.1}
+.prog li span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.prog li{grid-template-columns:minmax(0,1fr) auto}.prog b{grid-column:1/-1}}
+.call{position:relative;isolation:isolate;overflow:clip;background:radial-gradient(ellipse 60% 70% at 24% 66%,#3f78ff 0 20%,#1f5fff 44%,#0b2a8c88 72%,#05070f00 100%),var(--night)}
+.call .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(56px,8vw,120px)}
+.call figure{margin:0;aspect-ratio:1.32}
+.call .in>div{display:grid;gap:22px;justify-items:start}
+.mail{font-size:clamp(20px,2.1vw,27px);font-weight:600;text-underline-offset:7px;text-decoration-thickness:2px;overflow-wrap:anywhere}
+.btn{font:600 17px "Mona Sans",system-ui,sans-serif;min-height:50px;padding:0 24px;border:0;border-radius:25px;background:var(--amber);color:#0a0d1c;cursor:pointer}
+.btn:hover{background:#ffc340}
+@media(max-width:760px){.call .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="prog" id="programme"><div class="drift" data-h="54"></div><div class="drift end" data-h="58"></div><div class="in"><h2>Music I play</h2>
+<ul>
+<li><b>Winter, from The Four Seasons</b><span>Antonio Vivaldi</span><span>1725</span></li>
+<li><b>Partita No. 2 in D minor</b><span>Johann Sebastian Bach</span><span>1720</span></li>
+<li><b>Méditation, from Thaïs</b><span>Jules Massenet</span><span>1894</span></li>
+<li><b>Csárdás</b><span>Vittorio Monti</span><span>about 1904</span></li>
+<li><b>Violin Concerto in D minor, Op. 47</b><span>Jean Sibelius</span><span>1904</span></li>
+<li><b>Invierno Porteño</b><span>Astor Piazzolla</span><span>1970</span></li>
+</ul></div></section>
+
+<section class="call" id="contact"><div class="grain"></div><div class="in"><figure><div class="drift" data-h="30" data-taper="1"></div><img src="bench.jpg" loading="lazy" alt="Mozart Milan in a white sweatshirt, smiling on a round wooden bench with a violin, bow and white case"></figure>
+<div><h2>Book a date</h2><p>Send the date, the place and roughly how long you’d like music for.</p>
+<a class="mail" href="mailto:mozartmilan@outlook.com">mozartmilan@outlook.com</a><span class="pile"><span class="drift" data-h="13" data-taper="1" data-in="14"></span><button class="btn" id="copy">Copy email address</button></span></div></div></section>
+</main>
+<style>footer{padding-block:30px}footer .rule{padding-bottom:16px}footer nav{justify-content:center;padding:0}footer nav a:first-child{margin:0;color:inherit}</style>
+<footer><div class="rule in" aria-hidden="true"><svg><use href="#logo"/><use href="#hat"/></svg></div><nav class="in" aria-label="Footer"><a href="#top">Back to top</a><a href="#about">About</a><a href="#programme">Music</a><a href="#contact">Contact</a></nav><p class="note" style="text-align:center;margin:10px auto 0">Mozart Milan, Milano</p></footer>
+
+<script>{
+const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* film grain */
+{const c=document.createElement('canvas');c.width=c.height=180;const x=c.getContext('2d'),d=x.createImageData(180,180);
+for(let i=0;i<d.data.length;i+=4){d.data[i]=d.data[i+1]=d.data[i+2]=Math.random()*255;d.data[i+3]=Math.random()*150}
+x.putImageData(d,0,0);const u=`url(${c.toDataURL()})`;document.querySelectorAll('.grain').forEach(e=>e.style.background=u)}
+
+/* Crystals are painted as height maps: every shape is drawn many times, narrower and brighter, to make a ridge. */
+const blade=(x,y,a,len,w,tip=.8)=>(g,s)=>{g.save();g.translate(x,y);g.rotate(a);g.beginPath();g.moveTo(0,0);
+  g.lineTo(len*.12,w*s);g.lineTo(len*tip,w*s);g.lineTo(len*(tip+(1-tip)*(.4+.6*s)),0);g.lineTo(len*tip,-w*s);g.lineTo(len*.12,-w*s);g.fill();g.restore()};
+const hex=r=>(g,s)=>{g.beginPath();for(let i=0;i<6;i++)g.lineTo(r*(.35+.65*s)*Math.cos(i*Math.PI/3),r*(.35+.65*s)*Math.sin(i*Math.PI/3));g.fill()};
+const both=(x,len,w,tip)=>[blade(x,0,Math.PI/3,len,w,tip),blade(x,0,-Math.PI/3,len,w,tip)];
+const half=[[0,.05],[.02,.14],[.1,.225],[.2,.245],[.3,.215],[.355,.225],[.385,.17],[.47,.15],[.56,.17],[.595,.24],[.66,.255],[.78,.3],[.9,.275],[.975,.17],[1,.02]];
+const pts=[...half,...half.slice().reverse().map(([a,b])=>[a,-b])];
+const body=(x,L)=>(g,s)=>{const k=.3+.7*s,m=([a,b])=>[x+L*(.5+(a-.5)*(.55+.45*s)),L*b*k*1.14];g.beginPath();
+  pts.forEach((p,i)=>{const q=m(p),n=m(pts[(i+1)%pts.length]);i||g.moveTo((q[0]+n[0])/2,(q[1]+n[1])/2);if(i)g.quadraticCurveTo(...q,(q[0]+n[0])/2,(q[1]+n[1])/2)});g.fill()};
+const violins=()=>{const a=[body(.5,.4),blade(.08,0,0,.46,.022,.97),blade(.88,0,0,.11,.016,.5)];
+  [[.15,.11,.017],[.22,.2,.021],[.3,.25,.021],[.385,.15,.017]].forEach(b=>a.push(...both(...b,.7)));
+  [[.905,.05,.011]].forEach(b=>a.push(...both(...b,.7)));
+  return{arm:a,core:[hex(.125)],top(g){ // f-holes, fingerboard, strings, bridge, tailpiece
+    g.lineCap='round';g.strokeStyle='#000';for(const s of[1,-1]){g.lineWidth=.0085;g.beginPath();g.moveTo(.665,s*.034);g.bezierCurveTo(.655,s*.056,.685,s*.05,.71,s*.05);g.bezierCurveTo(.735,s*.05,.762,s*.046,.752,s*.068);g.stroke();
+      g.fillStyle='#000';for(const[u,v]of[[.668,.034],[.75,.068]]){g.beginPath();g.arc(u,s*v,.0085,0,7);g.fill()}}
+    g.fillStyle='#fff';g.fillRect(.4,-.0125,.23,.025);g.fillRect(.708,-.03,.008,.06);
+    g.beginPath();g.moveTo(.775,-.009);g.lineTo(.865,-.017);g.lineTo(.865,.017);g.lineTo(.775,.009);g.fill();
+    g.strokeStyle='#fff';g.lineWidth=.0022;for(const v of[-.0075,-.0025,.0025,.0075]){g.beginPath();g.moveTo(.6,v);g.lineTo(.78,v*1.1);g.stroke()}}}};
+const plate=()=>({core:[hex(.3)],arm:[blade(0,0,0,.94,.05,.8),blade(.6,0,0,.36,.105,.62),...both(.36,.3,.05,.75),...both(.55,.2,.045,.75),...both(.24,.14,.03,.7)]});
+const sector=()=>({core:[hex(.2)],arm:[blade(0,0,0,.95,.03,.86),blade(.74,0,0,.22,.06,.6),...both(.22,.2,.03,.75),...both(.36,.3,.036,.75),...both(.52,.23,.032,.75),...both(.67,.17,.032,.7)]});
+const stellar=()=>({core:[hex(.1)],arm:[blade(0,0,0,.96,.02,.9),...[...Array(8)].flatMap((_,i)=>both(.15+i*.095,.29*Math.sin((i+1.6)/9.4*Math.PI)+.03,.021,.72))]});
+const fern=()=>{const a=[blade(0,0,0,.97,.013,.94)];for(let i=0;i<15;i++){const x=.1+i*.056,l=.33*Math.pow(Math.sin((i+2)/17.5*Math.PI),.8)*(i%2?.72:1)+.015;a.push(...both(x,l,.0105,.8));
+  if(l>.13)for(const s of[1,-1])for(let k=1;k<5;k++){const d=l*k/5;a.push(blade(x+d*.5,s*d*.866,0,l*.22*(1-k/7),.007,.7))}}return{core:[hex(.06)],arm:a}};
+
+function relief(spec,S,soft){
+  const c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d',{willReadFrequently:true});
+  g.fillStyle='#000';g.fillRect(0,0,S,S);g.translate(S/2,S/2);g.scale(S*.49,S*.49);
+  const six=f=>{for(let i=0;i<6;i++){g.save();g.rotate(i*Math.PI/3+Math.PI/6);f();g.restore()}},N=28;
+  g.globalCompositeOperation='lighten';
+  for(let n=0;n<N;n++){const v=70+Math.round(165*n/(N-1)),s=1-n/N;g.fillStyle=`rgb(${v},${v},${v})`;six(()=>spec.arm.forEach(f=>f(g,s)));g.save();g.rotate(Math.PI/6);spec.core.forEach(f=>f(g,s));g.restore()}
+  g.globalCompositeOperation='source-over';if(spec.top)six(()=>spec.top(g));
+  const p=g.getImageData(0,0,S,S).data,M=S*S;let h=new Float32Array(M),t=new Float32Array(M);
+  for(let i=0;i<M;i++)h[i]=p[i*4];
+  const pass=(a,b,r)=>{for(let y=0;y<S;y++){let q=0;const o=y*S;for(let x=0;x<=r;x++)q+=a[o+x];for(let x=0;x<S;x++){b[x*S+y]=q/(2*r+1);if(x+r+1<S)q+=a[o+x+r+1];if(x-r>=0)q-=a[o+x-r]}}};
+  for(let k=0;k<2;k++){pass(h,t,soft);pass(t,h,soft)}
+  const out=new Uint8Array(M*4),K=S/1000*.085;
+  for(let y=1;y<S-1;y++)for(let x=1;x<S-1;x++){const i=y*S+x,a=Math.min(255,p[i*4]*3.6);if(!a)continue;
+    const dx=(h[i-1]-h[i+1])*K*2,dy=(h[i+S]-h[i-S])*K*2,l=Math.hypot(dx,dy,1);
+    out[i*4]=127.5+127.5*dx/l;out[i*4+1]=127.5+127.5*dy/l;out[i*4+2]=h[i];out[i*4+3]=a}
+  return{S,out,src:c}}
+
+/* One WebGL surface shades every crystal */
+const glc=document.createElement('canvas'),gl=glc.getContext('webgl',{premultipliedAlpha:true,antialias:false});let U=null;
+if(gl){const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o},P=gl.createProgram();
+gl.attachShader(P,sh(gl.VERTEX_SHADER,'attribute vec2 a;varying vec2 u;void main(){u=vec2(a.x,-a.y)*.5+.5;gl_Position=vec4(a,0,1);}'));
+gl.attachShader(P,sh(gl.FRAGMENT_SHADER,`precision highp float;varying vec2 u;uniform sampler2D t;uniform float T,ice,buzz;uniform vec2 m;
+vec3 st(vec3 a,vec3 b,float x,float y,float v){return mix(a,b,smoothstep(x,y,v));}
+void main(){vec4 q=texture2D(t,u);if(q.a<.01){gl_FragColor=vec4(0.);return;}
+vec2 n=q.rg*2.-1.;vec2 c=u-.5;float e=length(n);
+vec2 p=n*.85+c*2.1+m*.5;
+p+=.34*sin(p.yx*2.7+vec2(T*.32,-T*.26)+q.b*2.2);p+=.1*sin(p.yx*5.1+vec2(-T*.21,T*.37));
+p+=buzz*.12*sin(vec2(p.y,p.x)*22.+T*26.);
+float v=.5+.5*sin(p.x*2.6-p.y*3.4+q.b*2.4);
+vec3 k=vec3(.012,.02,.06),b=vec3(.1,.33,1.),l=vec3(.68,.78,1.),am=vec3(1.,.67,0.),br=vec3(.42,.25,.01);
+vec3 d=st(k,b,.04,.26,v);d=st(d,l,.26,.42,v);d=st(d,k,.44,.53,v);d=st(d,br,.55,.68,v);d=st(d,am,.68,.84,v);d=st(d,vec3(1.,.87,.5),.93,1.,v);
+d+=pow(max(0.,dot(normalize(vec3(n,.55)),normalize(vec3(-.45,.7,.6)))),26.)*vec3(.6,.7,.95);
+float lit=dot(n,normalize(vec2(-.5,.85)));
+vec3 w=mix(vec3(.36,.47,1.),vec3(.97,.98,1.),smoothstep(-.5,.45,lit+.35*(v-.5)));
+w=mix(w,vec3(.10,.14,.56),smoothstep(.02,.5,-lit));w=mix(w,vec3(1.,.74,.22),smoothstep(.3,.75,dot(n,normalize(vec2(.9,-.15))))*(.55+.45*v));
+w=mix(w,d,buzz*.55);
+vec3 r=mix(d,w,ice);gl_FragColor=vec4(clamp(r,0.,1.)*q.a,q.a);}`));
+gl.linkProgram(P);if(gl.getProgramParameter(P,gl.LINK_STATUS)){gl.useProgram(P);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+const a=gl.getAttribLocation(P,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+U={};for(const k of['T','ice','buzz','m'])U[k]=gl.getUniformLocation(P,k)}}
+
+function gem(el,spec,S,soft,ice){const r=relief(spec,S,soft),o={el,ice,buzz:0,seen:true,x:el.getContext('2d'),r};
+  if(U){o.tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,o.tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,S,S,0,gl.RGBA,gl.UNSIGNED_BYTE,r.out);
+    for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v)}
+  return o}
+const mouse=[0,0],aim=[0,0];
+function draw(o,T){const w=Math.max(2,Math.min(1200,Math.round(o.el.clientWidth*Math.min(2,devicePixelRatio||1))));if(o.el.width!==w)o.el.width=o.el.height=w;
+  o.x.clearRect(0,0,w,w);
+  if(!U){const S=o.r.S,d=new ImageData(S,S);for(let i=0;i<d.data.length;i+=4){const v=o.r.out[i+1]/255;d.data[i]=o.ice?120+130*v:255*v;d.data[i+1]=o.ice?140+110*v:80+95*v;d.data[i+2]=o.ice?255:255*(1-v);d.data[i+3]=o.r.out[i+3]}
+    o.r.src.getContext('2d').putImageData(d,0,0);o.x.drawImage(o.r.src,0,0,w,w);return}
+  if(glc.width!==w)glc.width=glc.height=w;gl.viewport(0,0,w,w);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.bindTexture(gl.TEXTURE_2D,o.tex);
+  gl.uniform1f(U.T,T);gl.uniform1f(U.ice,o.ice);gl.uniform1f(U.buzz,o.buzz);gl.uniform2f(U.m,...mouse);gl.drawArrays(gl.TRIANGLES,0,3);o.x.drawImage(glc,0,0)}
+
+/* strings */
+const notes=[['G','196 Hz','lowest',196,plate,4],['D','294 Hz','',293.66,sector,3],['A','440 Hz','the tuning note',440,stellar,2],['E','659 Hz','highest',659.26,fern,1.2]];
+$('#four').innerHTML=notes.map(([n,f,w,,,h])=>`<button type="button" aria-label="Play the open ${n} string"><canvas></canvas><b>${n}</b><i style="height:${h}px"></i><span>${f}${w?', '+w:''}</span></button>`).join('');
+const gems=[gem($('#gem'),violins(),1200,6,0)];
+document.querySelectorAll('#four button').forEach((b,i)=>{const o=gem(b.querySelector('canvas'),notes[i][4](),620,1,1);gems.push(o);b.onclick=()=>{bow(notes[i][3]);o.end=performance.now()+2300;b.classList.add('on');clearTimeout(o.t);o.t=setTimeout(()=>b.classList.remove('on'),2300)}});
+let ac,last;
+function bow(f){try{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();const t=ac.currentTime,out=ac.createGain();
+  if(last){last.gain.cancelScheduledValues(t);last.gain.setTargetAtTime(0,t,.05)}last=out;
+  out.gain.setValueAtTime(0,t);out.gain.linearRampToValueAtTime(.2,t+.22);out.gain.setValueAtTime(.2,t+1.5);out.gain.linearRampToValueAtTime(0,t+2.3);out.connect(ac.destination);
+  const lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.setValueAtTime(900,t);lp.frequency.linearRampToValueAtTime(Math.min(5200,f*7+1400),t+.35);
+  let n=lp;for(const[q,db]of[[290,5],[480,5],[1200,3],[2700,5]]){const e=ac.createBiquadFilter();e.type='peaking';e.frequency.value=q;e.Q.value=2.2;e.gain.value=db;n.connect(e);n=e}n.connect(out);
+  const vib=ac.createOscillator(),vg=ac.createGain();vib.frequency.value=5.6;vg.gain.setValueAtTime(0,t);vg.gain.linearRampToValueAtTime(f*.005,t+.9);vib.connect(vg);vib.start(t);vib.stop(t+2.4);
+  for(const d of[-2,2]){const o=ac.createOscillator(),g=ac.createGain();o.type='sawtooth';o.frequency.value=f;o.detune.value=d;g.gain.value=.4;vg.connect(o.frequency);o.connect(g).connect(lp);o.start(t);o.stop(t+2.4)}
+}catch(e){console.warn(e)}}
+
+addEventListener('pointermove',e=>{aim[0]=e.clientX/innerWidth-.5;aim[1]=.5-e.clientY/innerHeight});
+const eye=new IntersectionObserver(l=>l.forEach(e=>{gems.find(o=>o.el===e.target).seen=e.isIntersecting}));gems.forEach(o=>eye.observe(o.el));
+const all=()=>gems.forEach(o=>draw(o,8));all();
+const size=new ResizeObserver(all);size.observe($('#gem'));
+if(!still){const tick=n=>{mouse[0]+=(aim[0]-mouse[0])*.05;mouse[1]+=(aim[1]-mouse[1])*.05;
+  for(const o of gems)if(o.seen){o.buzz+=((n<(o.end||0)?1:0)-o.buzz)*.08;draw(o,8+n/1000)}requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+
+$('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('.mail').textContent);b.textContent='Email address copied'}catch{const r=document.createRange();r.selectNodeContents($('.mail'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Address selected, now copy it'}setTimeout(()=>b.textContent='Copy email address',2500)};
+}</script>
+<script>if(!document.documentElement.classList.contains('spring')){
+/* settled snow: lumpy on top, sagging underneath, redrawn to fit whatever it lies on */
+const lay=()=>document.querySelectorAll('.drift').forEach((e,k)=>{const inset=+e.dataset.in||0,W=e.clientWidth-inset*2,H=+e.dataset.h*(innerWidth<760&&!e.dataset.in?.7:1),t=e.dataset.taper;if(W<20)return;
+  const n=Math.max(5,Math.round(W/(H*1.5))),w=i=>.5+.28*Math.sin(i*1.9+k*2.3)+.22*Math.sin(i*4.7+k),top=[],low=[];
+  for(let i=0;i<=n;i++){const x=(t?0:-20)+i*(W+(t?0:40))/n,f=t?Math.pow(Math.sin(Math.PI*Math.min(1,Math.max(0,i/n))),.4):1;top.push([x,-H*(.3+.5*w(i))*f]);low.push([x+(i>0&&i<n?W/n*.3*Math.sin(i*3+k):0),H*(.08+.5*w(i*1.7+4))*f])}
+  const run=a=>a.slice(1,-1).map((p,i)=>{const q=a[i+2],end=i===a.length-3;return`Q${p} ${end?q:[(p[0]+q[0])/2,(p[1]+q[1])/2]}`}).join('');
+  low.reverse();e.innerHTML=`<svg width="${W}" height="1" style="left:${inset}px" aria-hidden="true"><path fill="url(#snow)" d="M${top[0]}${run(top)}L${low[0]}${run(low)}Z"/></svg>`});
+lay();const fit=new ResizeObserver(lay);fit.observe(document.body);
+
+/* falling snow */
+const c=document.getElementById('flakes'),x=c.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const art=[0,1].map(kind=>{const a=document.createElement('canvas');a.width=a.height=48;const g=a.getContext('2d');g.translate(24,24);
+  if(!kind){const r=g.createRadialGradient(0,0,0,0,0,22);r.addColorStop(0,'#fff');r.addColorStop(.45,'#fffffff0');r.addColorStop(1,'#fff0');g.fillStyle=r;g.fillRect(-24,-24,48,48)}
+  else{g.strokeStyle='#fff';g.lineWidth=2.6;g.lineCap='round';for(let i=0;i<6;i++){g.rotate(Math.PI/3);g.beginPath();g.moveTo(0,0);g.lineTo(0,21);g.moveTo(-6,18);g.lineTo(0,12);g.lineTo(6,18);g.moveTo(-5,11);g.lineTo(0,6);g.lineTo(5,11);g.stroke()}}return a});
+let W=0,H=0,D=1,F=[],wind=0,push=0,was=0,sy=scrollY;
+const size=()=>{D=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;const n=Math.round(Math.min(150,45+W*H/11000));
+  F=Array.from({length:n},(_,i)=>{const z=Math.random()**1.7,k=z>.45&&i%3===0?1:0;return{x:Math.random()*W,y:Math.random()*H,z,k,r:k?7+z*9:2.5+z*7,p:Math.random()*7,s:Math.random()-.5}});paint(0)};
+const paint=t=>{x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);for(const f of F){x.globalAlpha=.45+.5*f.z;x.save();x.translate(f.x+Math.sin(t*.7+f.p)*14*(.4+f.z),f.y);if(f.k)x.rotate(f.p+t*f.s);x.drawImage(art[f.k],-f.r,-f.r,f.r*2,f.r*2);x.restore()}};
+size();addEventListener('resize',()=>{if(innerWidth!==W||Math.abs(innerHeight-H)>120)size()});
+if(!calm){addEventListener('pointermove',e=>push=(e.clientX/innerWidth-.5)*50);
+  const fall=n=>{const dt=Math.min(.05,(n-was)/1000),dy=scrollY-sy;was=n;sy=scrollY;wind+=(push-wind)*.02;
+    for(const f of F){f.y+=(22+f.z*62)*dt-dy*(.25+.6*f.z);f.x+=wind*(.3+f.z)*dt;const m=H+40;f.y=((f.y+20)%m+m)%m-20;const q=W+40;f.x=((f.x+20)%q+q)%q-20}
+    paint(n/1000);requestAnimationFrame(fall)};requestAnimationFrame(fall)}
+}</script></body></html>
