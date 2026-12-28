@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Mozart Milan</title>
-<meta name="claude:search" content="The one-page portfolio website of Mozart Milan, artist/violinist and owner of the record label Milano. Visitors see portraits, play the four open violin strings by pressing ice crystals, read a programme and find contact details. Liquid-chrome snowflake built from six violins, electric blue, amber and black, then pale ice gradients, dressed for the holidays with falling snow and snowdrifts. Also a musician site, personal site or booking page.">
+<meta name="claude:search" content="The one-page portfolio website of Mozart Milan, artist/violinist and owner of the record label Milano. Visitors see portraits, play the four open violin strings by pressing ice crystals, read a programme and find contact details. Liquid-chrome snowflake built from six violins, electric blue, silver and deep navy with touches of soft gold, then pale ice gradients, dressed for the holidays with falling snow and snowdrifts. Also a musician site, personal site or booking page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
 <style>
@@ -57,7 +57,7 @@ nav svg{width:46px;height:46px}
 #gem{left:50%;top:35%;width:min(118vw,60svh)}nav{gap:4px 18px}.say h1{font-size:clamp(44px,13.5vw,68px)}}
 </style>
 <header class="hero" id="top"><div class="grain"></div>
-<canvas id="gem" role="img" aria-label="A snowflake in liquid blue and gold chrome, its six arms formed by six violins"></canvas>
+<canvas id="gem" role="img" aria-label="A snowflake in liquid blue and silver chrome with soft gold glints, its six arms formed by six violins"></canvas>
 <nav class="in"><a href="#top" aria-label="Milano, home"><svg><use href="#logo"/></svg></a><a href="#about">About</a><a href="#programme">Music</a><a href="#contact">Contact</a></nav>
 <div class="say in"><h1>Mozart Milan</h1><p>Artist/Violinist, and owner of the record label Milano.</p></div>
 <div class="rule in" aria-hidden="true"><svg><use href="#logo"/><use href="#hat"/></svg></div>
@@ -187,9 +187,9 @@ vec2 p=n*.85+c*2.1+m*.5;
 p+=.34*sin(p.yx*2.7+vec2(T*.32,-T*.26)+q.b*2.2);p+=.1*sin(p.yx*5.1+vec2(-T*.21,T*.37));
 p+=buzz*.12*sin(vec2(p.y,p.x)*22.+T*26.);
 float v=.5+.5*sin(p.x*2.6-p.y*3.4+q.b*2.4);
-vec3 k=vec3(.012,.02,.06),b=vec3(.1,.33,1.),l=vec3(.68,.78,1.),am=vec3(1.,.67,0.);
+vec3 k=vec3(.05,.13,.42),b=vec3(.1,.33,1.),l=vec3(.68,.78,1.),am=vec3(.9,.76,.5);
 vec3 sv=vec3(.74,.77,.84),wh=vec3(.98,.98,1.),gr=vec3(.34,.37,.46);
-vec3 d=st(k,b,.02,.1,v);d=st(d,sv,.16,.31,v);d=st(d,wh,.38,.5,v);d=st(d,mix(gr,b,.42),.56,.68,v);d=st(d,k,.72,.84,v);d=st(d,am,.945,.985,v);
+vec3 d=st(k,b,.02,.1,v);d=st(d,sv,.16,.31,v);d=st(d,wh,.38,.5,v);d=st(d,mix(gr,b,.42),.56,.68,v);d=st(d,mix(k,gr,.3),.75,.87,v);d=st(d,am,.968,1.,v);
 d+=pow(max(0.,dot(normalize(vec3(n,.55)),normalize(vec3(-.45,.7,.6)))),26.)*vec3(.6,.7,.95);
 float lit=dot(n,normalize(vec2(-.5,.85)));
 vec3 w=mix(vec3(.36,.47,1.),vec3(.97,.98,1.),smoothstep(-.5,.45,lit+.35*(v-.5)));
