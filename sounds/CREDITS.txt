@@ -1,0 +1,7 @@
+Violin pizzicato recordings
+
+From VSCO 2 Community Edition by Versilian Studios (Sam Gossner), with recordings by Simon Dalzell of Ivy Audio.
+Source: https://github.com/sgossner/VSCO-2-CE
+License: CC0 1.0 Universal (public domain)
+
+Changes: cut, tuned to G3, D4, A4 and E5, evened out in volume, and saved as MP3.
